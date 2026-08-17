@@ -2,7 +2,7 @@
 
 A hands-on lab for learning Docker, Docker Compose, Docker Hub and AWS EC2 deployment, using a small full-stack to-do app as the subject.
 
-The application already exists under [workloads/3-tier-app](workloads/3-tier-app). Your job in this project is not to write application code, it is to containerize, compose and deploy what is already there.
+The application already exists under [3-tier-app](3-tier-app). Your job in this project is not to write application code, it is to containerize, compose and deploy what is already there.
 
 ## Architecture
 
@@ -39,7 +39,7 @@ By the end of this project you will be able to:
 ## Repository structure
 
 ```
-workloads/3-tier-app/
+3-tier-app/
 ├── backend/
 │   ├── main.py
 │   ├── models.py
@@ -170,7 +170,7 @@ Compose creates a default network where each service is reachable by its service
 **Run it:**
 
 ```bash
-cd workloads/3-tier-app
+cd 3-tier-app
 docker compose up -d --build
 docker compose ps
 ```
